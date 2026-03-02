@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANALYTICS EDUCATORS</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f2027;color:white;overflow-x:hidden}
+#particles-js{position:fixed;width:100%;height:100%;z-index:-1}
+nav{background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);padding:15px;text-align:center;position:sticky;top:0;z-index:1000}
+nav a{color:white;margin:15px;text-decoration:none;font-weight:600;cursor:pointer;transition:0.3s}
+nav a:hover{color:#00e6ff}
+section{display:none;padding:80px 20px;min-height:100vh;text-align:center}
+.active{display:block}
+h1{font-size:40px;margin-bottom:15px}
+h2{font-weight:400;margin-bottom:10px}
+button{padding:12px 25px;border:none;border-radius:30px;background:#00e6ff;color:black;font-weight:700;cursor:pointer;transition:0.3s}
+button:hover{transform:scale(1.05);background:white}/* Courses */ .courses-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:50px} .card{background:rgba(255,255,255,0.08);padding:25px;border-radius:20px;cursor:pointer;transition:0.4s;box-shadow:0 10px 25px rgba(0,0,0,0.4)} .card:hover{transform:translateY(-10px);background:rgba(255,255,255,0.15)} .desc{display:none;margin-top:15px;font-size:14px;opacity:0.9}
+
+/* Contact */ .contact-box{background:rgba(0,0,0,0.6);padding:50px;border-radius:25px;max-width:450px;margin:40px auto;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+
+/* Login */ .form-box{background:white;color:black;padding:50px;border-radius:25px;max-width:400px;margin:40px auto;box-shadow:0 10px 30px rgba(0,0,0,0.5)} input{width:100%;margin:15px 0;padding:12px;border-radius:12px;border:1px solid #ccc} .submit-btn{width:100%;padding:12px;border:none;border-radius:25px;background:#004e92;color:white;font-weight:700} .footer{padding:20px;text-align:center;background:rgba(0,0,0,0.6)} </style>
+
+</head>
+<body><div id="particles-js"></div><nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('courses')">Courses</a>
+<a onclick="showPage('contact')">Contact</a>
+<a onclick="showPage('login')">Login</a>
+</nav><section id="home" class="active">
+<h1>ANALYTICS EDUCATORS</h1>
+<h2>Premium Technology Learning Platform</h2>
+<p>Master ML, Java, Python, Excel Automation & Website Development</p>
+<br>
+<button onclick="showPage('courses')">Explore Courses</button>
+</section><section id="courses">
+<h1>Our Courses</h1>
+<div class="courses-container">
+<div class="card" onclick="toggle('ml')">Machine Learning<div id="ml" class="desc">Learn algorithms, deep learning basics, model training and real-world AI projects.</div></div>
+<div class="card" onclick="toggle('java')">Java Programming<div id="java" class="desc">Master OOP concepts, backend systems and enterprise-level applications.</div></div>
+<div class="card" onclick="toggle('python')">Python Programming<div id="python" class="desc">Automation, data science, AI development and scripting from beginner to advanced.</div></div>
+<div class="card" onclick="toggle('excel')">Excel Automation<div id="excel" class="desc">Dashboards, VBA macros, reporting automation and analytics tools.</div></div>
+<div class="card" onclick="toggle('web')">Website Development<div id="web" class="desc">HTML, CSS, JavaScript and modern frameworks to build responsive websites.</div></div>
+</div>
+</section><section id="contact">
+<h1>Contact Us</h1>
+<div class="contact-box">
+<p><strong>Email:</strong> taxanadhya2@gmail.com</p>
+<p><strong>Phone:</strong> 9830413433</p>
+</div>
+</section><section id="login">
+<h1>Login / Sign Up</h1>
+<div class="form-box">
+<input type="email" placeholder="Enter Email">
+<input type="password" placeholder="Enter Password">
+<button class="submit-btn">Submit</button>
+</div>
+</section><div class="footer">
+© 2026 ANALYTICS EDUCATORS | Designed with Innovation
+</div><script>
+function showPage(pageId){
+document.querySelectorAll('section').forEach(sec=>sec.classList.remove('active'));
+document.getElementById(pageId).classList.add('active');
+window.scrollTo(0,0);
+}
+function toggle(id){
+var x=document.getElementById(id);
+x.style.display=x.style.display==='block'?'none':'block';
+}
+particlesJS("particles-js",{
+"particles":{"number":{"value":80},"size":{"value":3},"move":{"speed":2},"line_linked":{"enable":true}},
+"interactivity":{"events":{"onhover":{"enable":true,"mode":"repulse"}}}
+});
+</script></body>
+</html>
